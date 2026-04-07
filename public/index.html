@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Firebase App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Firebase App</h1>
+
+    <section id="signedOut"> 
+        <button id="signInBtn">Sign in with Google</button>
+    </section>
+
+    <section id="signedIn">
+        <div>
+            <h1 id="name">""</h1>
+            <h2 id="email">""</h2>
+        </div>
+        <br>
+        <form>
+            <label for="bestState">What is your favorite state?</label>
+            <input type="text" id="bestState">
+
+            <label for="fileSubmit">add image of that place</label>
+            <input type="file" id="fileSubmit">
+
+            <label for="presSubmit">Submit</label>
+            <input type="submit" id="presSubmit">
+        </form>
+        <section>
+            <ol id="classes">
+            </ol>
+            <div id="buttonDiv">
+                <button id="createClass">Add more classes!</button>
+            </div>
+        </section>
+        <br><br>
+        <button id="signOutBtn">Sign out</button>
+    </section>
+
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/12.11.0/firebase-firestore.js"></script>
+    
+    <script>
+        const firebaseConfig = {
+            apiKey: "AIzaSyDLVXLm_om_ChddBVXi51xDedveveBMGt4",
+            authDomain: "fir-project-5ff2b.firebaseapp.com",
+            projectId: "fir-project-5ff2b",
+            storageBucket: "fir-project-5ff2b.firebasestorage.app",
+            messagingSenderId: "591420818149",
+            appId: "1:591420818149:web:06e028679c487bdfdf8a0c",
+            measurementId: "G-GFZYMRQ5W7"
+        };
+        
+        // This makes the 'firebase' object available to app.js
+        firebase.initializeApp(firebaseConfig);
+    </script>
+
+    <script src="app.js"></script>
+</body>
+</html>

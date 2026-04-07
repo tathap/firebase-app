@@ -1,0 +1,22 @@
+body{
+    background-color:grey;
+}
+#name{
+    color:blue;
+    font-family:verdana;
+    font-size:2em;
+}
+#email{
+    color:blue;
+    font-size:1em;
+}
+div:not(#buttonDiv){
+    border:1px solid white;
+    border-radius:2px;
+    margin: 3px;
+}
+#createClass{
+    padding: 10px;
+    border-radius:5px;
+    background-color:green;
+}
